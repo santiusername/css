@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>listas</h1>
+
+<ul>
+    <li>elemento 1</li>
+    <li>elemento 2</li>
+</ul>
+
+<ol>
+    <li>elemento ordenado 1</li>
+    <li>elemento ordenado 2</li>
+</ol>
+
+<p>soy un párrafo</p>
+<p class="my-class">yo también</p>
+<p id="my-id">Al igual que yo</p>
+
+<div>
+    <p>y yo soy un párrafo fuera de un div.</p>
+</div>
+
+<p>yo soy un párrafo2</p>
+<button>soy un botón</button>
+<p>yo también soy un párrafo</p>
+
+<div id="first">soy el primer div.</div>
+<div id="second">soy el segundo div.</div>
+<div id="third">soy el tercer div.</div>
+
+<div style="background-color:#Fd8b65; width:300px; text-align:center;">
+    soy un div con CSS en línea
+</div>
+
+<p>Ejemplo de texto preformateado:</p>
+<pre>
+dato    80     60
+dato    50     70
+dato    50     8
+</pre>
+
+<p>La fórmula del agua es H<sub>2</sub>O</p>
+
+<p>
+La fórmula de Einstein es E = mc<sup>2</sup>.
+Es la teoría de la relatividad.
+</p>
+
+<p class="instructions-container">
+    <label for="zip">
+        zip code <span class="instructions">5 digits</span>
+    </label>
+    <input type="number" id="zip" name="zip" maxlength="5">
+</p>
+
+<label for="areacode">Phone * <span class="hidden">Area Code</span></label>
+<input required type="tel" name="areacode" id="areacode" maxlength="3">
+-
+<label for="threedigits"><span class="hidden">First Three Phone Digits</span>*</label>
+<input required type="tel" name="threedigits" id="threedigits" maxlength="3">
+-
+<label for="fourdigits" class="inline"> <span class="hidden">Last Four Phone Digits</span>*</label>
+<input required type="tel" name="fourdigits" id="fourdigits" maxlength="4">
+
+</body>
+</html>

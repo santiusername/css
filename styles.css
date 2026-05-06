@@ -1,0 +1,90 @@
+p {
+    color: blue;
+    font-family: Avenir;
+}
+
+.my-class {
+    color: blue;
+    font-family: Avenir;
+}
+
+#my-id {
+    color: red;
+    font-family: Courier;
+}
+
+div p {
+    color: aqua;
+    font-family: Avenir;
+}
+
+div, button {
+    color: brown;
+    font-family: Avenir;
+}
+
+
+#first {
+    background-color: red;
+    width: auto;
+    font-family: Arial;
+}
+
+#second {
+    background-color: #17A5BD;
+    width: 200px;
+    font-family: "Times New Roman";
+}
+
+#third {
+    background-color: rgb(255, 150, 90);
+    width: 50%;
+    font-family: Courier;
+}
+
+pre {
+    display: block;
+    font-family: monospace;
+    white-space: pre;
+    margin: 2em 0;
+}
+
+
+sub {
+    vertical-align: sub;
+    font-size: smaller;
+}
+
+sup {
+    vertical-align: super;
+    font-size: smaller;
+}
+
+ul {
+    list-style-type: disc;
+    padding-inline-start: 40px;
+}
+
+ol {
+    list-style-type: decimal;
+    padding-inline-start: 40px;
+}
+
+.instructions {
+    display: block;
+    font-size: 0.8em;
+    color: gray;
+}
+
+.instructions-container {
+    margin-bottom: 2em;
+}
+
+.hidden {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
